@@ -1,0 +1,25 @@
+{
+  "name": "doge-unblocker",
+  "version": "2026.1.0",
+  "description": "Much unblocker, so proxy, wow! 🐕 A web proxy service that ONLY works in GitHub Codespaces.",
+  "main": "index.js",
+  "scripts": {
+    "start": "node index.js",
+    "dev": "node index.js"
+  },
+  "keywords": [
+    "doge",
+    "unblocker",
+    "proxy",
+    "codespaces",
+    "2026"
+  ],
+  "author": "rivertabor9-ui",
+  "license": "MIT",
+  "dependencies": {
+    "express": "^4.18.2",
+    "unblocker": "^2.2.0",
+    "cors": "^2.8.5",
+    "http-proxy": "^1.18.1"
+  }
+}
